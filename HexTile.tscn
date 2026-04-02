@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://xqmqrvjjwvl4"]
+
+[ext_resource type="Script" uid="uid://chrgb040ip0h0" path="res://HexTile.gd" id="1_gtyx1"]
+
+[node name="Area2D" type="Area2D" unique_id=473894061]
+script = ExtResource("1_gtyx1")
+
+[node name="TerrainSprite" type="Sprite2D" parent="." unique_id=1042685404]
+show_behind_parent = true
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=159725797]
+color = Color(1, 1, 1, 0.7058824)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1572522857]
+
+[node name="UnitSprite" type="Sprite2D" parent="." unique_id=1735508698]
+
+[node name="TerrainLabel" type="Label" parent="." unique_id=1575493523]
+offset_left = -10.0
+offset_top = -18.0
+offset_right = 12.0
+offset_bottom = 5.0
+text = "🌾"
+
+[node name="LevelLabel" type="Label" parent="." unique_id=1051374185]
+offset_left = -8.0
+offset_top = 4.0
+offset_right = 8.0
+offset_bottom = 27.0
+text = "1"
